@@ -16,7 +16,9 @@ Dynamic picking of objects on a moving conveyor with a Dobot Magician and an Int
 | [pick_and_stack_side.mp4](media/pick_and_stack_side.mp4) | 옆에서 본 컨베이어 파지와 높이별 적재 (1분 30초) |
 | [dashboard.mp4](media/dashboard.mp4) | 디지털 트윈 웹 대시보드 (1분 30초) |
 | [turtlebot_delivery.mp4](media/turtlebot_delivery.mp4) | TurtleBot3 자율 운송 (2배속) |
-| [YouTube 시연 1](https://youtu.be/IaIccmpPIqI) · [YouTube 시연 2](https://youtube.com/shorts/k5Oa1lN6XsI) | 전체 시연 |
+| [YouTube: 두봇 동적 파지 시연](https://youtu.be/Z0qvafFUvIA) | 동적 파지 전체 시연 |
+| [YouTube: 터틀봇 자율주행](https://youtu.be/uVL--Iv8C4A) | TurtleBot3 자율주행 전체 시연 |
+| [YouTube: 두봇 4배속](https://youtu.be/IaIccmpPIqI) · [터틀봇 4배속](https://youtube.com/shorts/k5Oa1lN6XsI) | 빠른 요약 |
 
 ## 프로젝트 정보
 
