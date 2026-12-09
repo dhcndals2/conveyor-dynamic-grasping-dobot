@@ -24,7 +24,7 @@ Dynamic picking of objects on a moving conveyor with a Dobot Magician and an Int
 
 | 항목 | 내용 |
 |---|---|
-| 과정 | SSAFY 14기 관통 프로젝트 (2025-12, 2인 팀) |
+| 과정 | SSAFY 14기 관통 프로젝트 (2025-11–12, 2인 팀) |
 | 본인 역할 | **비전(YOLO, RealSense)과 비전-로봇 연동**: 좌표 보정, 동적 파지, Dobot 제어, 디지털 트윈 대시보드 |
 | 팀원 역할 | ROS 2와 TurtleBot3 자율주행, 작업 큐 |
 | 하드웨어 | Dobot Magician, TurtleBot3 Waffle Pi, Intel RealSense D435i, 컨베이어 벨트 (Raspberry Pi 제어) |
